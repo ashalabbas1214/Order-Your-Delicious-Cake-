@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Order Your Delicious Cake</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: #fff3f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card{
+    background: white;
+    width: 350px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    animation: fadeIn 1s ease;
+}
+
+h2{
+    text-align: center;
+    color: #d63384;
+}
+
+button{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background: #ff69b4;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #ff1493;
+}
+
+#result{
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    background: #e6ffe6;
+    display: none;
+    text-align: center;
+    animation: bounce 0.8s;
+}
+
+/* Animations */
+@keyframes fadeIn{
+    from{opacity:0; transform: translateY(20px);}
+    to{opacity:1; transform: translateY(0);}
+}
+
+@keyframes bounce{
+    0%{transform: scale(0.8);}
+    60%{transform: scale(1.05);}
+    100%{transform: scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h2>🎂 Order Your Delicious Cake 🎉</h2>
+
+    <label>Choose Cake Size:</label><br>
+    <select>
+        <option>Small (Serves 4–6)</option>
+        <option>Medium</option>
+        <option>Large</option>
+    </select><br><br>
+
+    <label>Extras:</label><br>
+    <input type="checkbox"> Chocolate Chips 🍫<br>
+    <input type="checkbox"> Fresh Strawberries 🍓<br>
+    <input type="checkbox"> Rainbow Sprinkles 🌈<br><br>
+
+    <button onclick="placeOrder()">Place Order</button>
+
+    <div id="result">
+        🎉 Your order has been submitted! <br>
+        🎂 Order Number: <b>2561</b> <br>
+        🥳 Thank you!
+    </div>
+</div>
+
+<script>
+function placeOrder(){
+    document.getElementById("result").style.display = "block";
+}
+</script>
+
+</body>
+</html>
